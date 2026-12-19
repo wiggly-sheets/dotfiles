@@ -14,3 +14,10 @@
 
 # Ignore OS metadata
 \.DS_Store
+
+# Extraneous docs/backups at any depth
+README
+README\..*
+LICENSE
+LICENSE\..*
+.+\.bak
