@@ -303,6 +303,26 @@ auth       sufficient     pam_tid.so" /etc/pam.d/sudo 2>/dev/null && print_succe
   fi
 }
 
+setup_halloy_themes() {
+  print_status "Linking Halloy themes into config (outside git)..."
+  local themes_target rel_target link
+  if [[ "$OS" == "macos" ]]; then
+    themes_target="$HOME/Library/Application Support/halloy/themes"
+    rel_target="../../../Library/Application Support/halloy/themes"
+  else
+    themes_target="$HOME/.local/share/halloy/themes"
+    rel_target="../../../.local/share/halloy/themes"
+  fi
+  mkdir -p "$themes_target"
+  link="$HOME/.config/halloy/themes"
+  if [[ -e "$link" && ! -L "$link" ]]; then
+    print_warning "Halloy themes path exists; leaving it alone"
+  else
+    ln -sfn "$rel_target" "$link"
+  fi
+  print_success "Halloy themes linked"
+}
+
 # ==========================================================================
 # MAIN
 # ==========================================================================
@@ -314,6 +334,7 @@ main() {
   setup_homebrew
   setup_symlinks
   setup_skills
+  setup_halloy_themes
   install_packages
   setup_touchid
   if [[ -f "$HOME/.zshrc" ]]; then

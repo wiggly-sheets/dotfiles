@@ -120,6 +120,7 @@ current_setup
 *.mbd
 
 # Local app state
+macos/halloy/themes
 obsidian/workspace.json
 CodeEdit/editor-restoration.db
 opencode/session-reflections/
@@ -145,3 +146,4 @@ opencode/plugins/orca-opencode-status-tui/tui.js
 vifminfo.json
 broot/launcher/installed-v*
 .zcompdump*
+common/broot/launcher/bash/br
