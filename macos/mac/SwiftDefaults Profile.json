@@ -1,0 +1,427 @@
+{
+  "appVersion" : "1.0",
+  "format" : 1,
+  "macOSVersion" : "27.3.0",
+  "values" : [
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "AppleKeyboardUIMode",
+      "type" : "integer",
+      "value" : "0"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "ApplePressAndHoldEnabled",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "AppleShowAllExtensions",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "AppleSpacesSwitchOnActivate",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSAutomaticPeriodSubstitutionEnabled",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSCloseAlwaysConfirmsChanges",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSConvolutionOverride1",
+      "type" : "float",
+      "value" : "0.10000000149011612"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSQuitAlwaysKeepsWindows",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSSplitViewItemSidebarDefaultsToFloatingAppearance",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSTableViewDefaultSizeMode",
+      "type" : "integer",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSToolbarTitleViewRolloverDelay",
+      "type" : "float",
+      "value" : "0"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "NSWindowShouldDragOnGesture",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "com.apple.keyboard.fnState",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "com.apple.mouse.linear",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "NSGlobalDomain",
+      "key" : "com.apple.mouse.scaling",
+      "type" : "float",
+      "value" : "3.5"
+    },
+    {
+      "domain" : "com.apple.ActivityMonitor",
+      "key" : "IconType",
+      "type" : "integer",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.AppleMultitouchTrackpad",
+      "key" : "Clicking",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.AppleMultitouchTrackpad",
+      "key" : "DragLock",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.AppleMultitouchTrackpad",
+      "key" : "Dragging",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.AppleMultitouchTrackpad",
+      "key" : "FirstClickThreshold",
+      "type" : "integer",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.AppleMultitouchTrackpad",
+      "key" : "TrackpadThreeFingerDrag",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.HIToolbox",
+      "key" : "AppleFnUsageType",
+      "type" : "integer",
+      "value" : "3"
+    },
+    {
+      "domain" : "com.apple.LaunchServices",
+      "key" : "LSQuarantine",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.Music",
+      "key" : "userWantsPlaybackNotifications",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.Safari",
+      "key" : "ShowFullURLInSmartSearchField",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.TextEdit",
+      "key" : "RichText",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.TimeMachine",
+      "key" : "DoNotOfferNewDisksForBackup",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.WindowManager",
+      "key" : "EnableStandardClickToShowDesktop",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.WindowManager",
+      "key" : "EnableTiledWindowMargins",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.WindowManager",
+      "key" : "EnableTilingByEdgeDrag",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.WindowManager",
+      "key" : "EnableTopTilingByEdgeDrag",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.WindowManager",
+      "key" : "StageManagerHideWidgets",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.WindowManager",
+      "key" : "StandardHideWidgets",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "autohide",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "autohide-delay",
+      "type" : "float",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "autohide-time-modifier",
+      "type" : "integer",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "expose-group-apps",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "largesize",
+      "type" : "integer",
+      "value" : "54"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "magnification",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "mineffect",
+      "type" : "string",
+      "value" : "genie"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "mru-spaces",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "scroll-to-open",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "show-recents",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "static-only",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.dock",
+      "key" : "tilesize",
+      "type" : "integer",
+      "value" : "42"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "AppleShowAllFiles",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "CreateDesktop",
+      "type" : "boolean",
+      "value" : "true"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "FXDefaultSearchScope",
+      "type" : "string",
+      "value" : "SCev"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "FXEnableExtensionChangeWarning",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "FXPreferredViewStyle",
+      "type" : "string",
+      "value" : "clmv"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "FXRemoveOldTrashItems",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "FinderSpawnTab",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "QuitMenuItem",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "ShowExternalHardDrivesOnDesktop",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "ShowHardDrivesOnDesktop",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "ShowMountedServersOnDesktop",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "ShowPathbar",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "ShowRemovableMediaOnDesktop",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "ShowStatusBar",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "_FXEnableColumnAutoSizing",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "_FXShowPosixPathInTitle",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "_FXSortFoldersFirst",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.finder",
+      "key" : "_FXSortFoldersFirstOnDesktop",
+      "type" : "boolean",
+      "value" : "1"
+    },
+    {
+      "domain" : "com.apple.menuextra.clock",
+      "key" : "FlashDateSeparators",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.menuextra.clock",
+      "key" : "ShowSeconds",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.screencapture",
+      "key" : "location",
+      "type" : "string",
+      "value" : "~\/Pictures\/Screenshots"
+    },
+    {
+      "domain" : "com.apple.screencapture",
+      "key" : "show-thumbnail",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.screencapture",
+      "key" : "type",
+      "type" : "string",
+      "value" : "png"
+    },
+    {
+      "domain" : "com.apple.spaces",
+      "key" : "spans-displays",
+      "type" : "boolean",
+      "value" : "0"
+    },
+    {
+      "domain" : "com.apple.universalaccess",
+      "key" : "showWindowTitlebarIcons",
+      "type" : "boolean",
+      "value" : "1"
+    }
+  ]
+}

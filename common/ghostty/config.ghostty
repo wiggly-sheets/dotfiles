@@ -1,0 +1,26 @@
+font-size = 13
+mouse-hide-while-typing = true
+window-decoration = true
+macos-option-as-alt = true
+font-family = "Liga SFMono Nerd Font"
+font-thicken = false
+theme = tokyonight
+keybind = global:ctrl+grave_accent=toggle_quick_terminal
+cursor-style = underline
+cursor-style-blink = true
+link-url = true
+window-inherit-working-directory = true
+window-inherit-font-size = true
+window-theme = system
+clipboard-trim-trailing-spaces = true
+mouse-hide-while-typing = true
+macos-titlebar-proxy-icon = hidden
+macos-icon = official
+macos-icon-frame = aluminum
+macos-icon-ghost-color = FFFFFF
+macos-icon-screen-color = 000000
+confirm-close-surface=false
+shell-integration-features = no-title
+shell-integration-features = no-cursor
+window-padding-x = 10
+window-padding-y = 10

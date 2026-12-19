@@ -1,0 +1,253 @@
+# Spacemap config
+
+[grid]
+cols = 4
+rows = 2
+cellStyle = "simple"
+showMode = "all"
+multiMonitorHUDMode = "unified"
+unifiedHUDVisibility = "active"
+separateHUDVisibility = "all"
+maxSpaces = 8
+showSpaceNumbers = true
+showSpaceLayout = false
+showIconStrip = true
+showMultiAppIcons = false
+hudIconSource = "native"
+hudIconStripSeparate = true
+hudIconStripSource = "sbarFont"
+
+[spaceNames]
+showSpaceNames = false
+namingMode = "auto"
+autoNameAppCount = 3
+
+[spaceNames.names]
+"1" = "Test"
+"2" = ""
+"3" = ""
+
+[appearance]
+theme = "tokyonight"
+themeLight = ""
+themeDark = ""
+mode = "auto"
+backgroundAlpha = 1.0
+backgroundStyle = "glass"
+glassStyle = "clear"
+glassClearVariant = 11
+glassRegularVariant = 21
+glassTintedVariant = 9
+glassTintedMaterial = "regular"
+glassTintStrength = "light"
+glassClearOpacity = 1.0
+glassRegularOpacity = 1.0
+glassTintedOpacity = 1.0
+solidOpacity = 1.0
+matchBackgroundOpacity = false
+hudShadow = true
+hudCornerRadius = 4.0
+hudFontName = "LigaSFMonoNerdFont-Heavy"
+hudFontSize = 12.0
+hudTextColor = "f4f8f8"
+spacesMatchBackground = false
+spacesBackgroundStyle = "glass"
+spacesGlassStyle = "tinted"
+spacesGlassClearVariant = 11
+spacesGlassRegularVariant = 0
+spacesGlassTintedVariant = 4
+spacesGlassTintedMaterial = "regular"
+spacesGlassTintStrength = "full"
+spacesOpacity = 1.0
+spacesCornerRadius = 2.0
+iconScale = 0.5
+uiScale = 0.4
+
+[behavior]
+autoHideTimeout = 1
+gridGrowsPastMaxSpaces = true
+searchAutoHideTimeout = 0
+displayNavigationWrap = "within"
+jumpToSpaceEnabled = true
+fuzzySpaceJumpEnabled = true
+focusSpaceOnWindowDrop = "never"
+focusSpaceOnWindowDropModifier = "command"
+showHUDOnSpaceChange = false
+showBSPLayoutBadge = true
+showStackLayoutBadge = true
+showFloatLayoutBadge = true
+showHUDInteractionFeedback = true
+spaceDropMode = "content"
+spaceDragFocus = "stay"
+windowDragFocus = "destination"
+showThumbnailWallpaper = true
+hudAnimationsEnabled = true
+hudAnimationStyle = "natural"
+hudAnimationSpeed = "fast"
+hudLeftClickAction = "focusSpace"
+hudRightClickAction = "destroySpace"
+hudMiddleClickAction = "moveWindowHere"
+hudSearchMode = "smart"
+hudSwipeLaunch = "modifier"
+hudSwipeModifier = "option"
+hudSwipeInverted = false
+hudSwipeSensitivity = "medium"
+hudCreatesMissingSpaces = false
+hudEntranceStyle = "scale"
+presence = "none"
+menuBarDisplayMode = "icon"
+menuBarNearbyCount = 3
+updateMode = "auto"
+
+[behavior.hotkey]
+keyKind = "keyCode"
+keyCode = 49
+modifiers = ["ctrl"]
+
+[behavior.pinnedHotkey]
+keyKind = "none"
+modifiers = []
+
+[behavior.glyphStripHotkey]
+keyKind = "none"
+modifiers = []
+
+[behavior.hudMoveSpaceBackHotkey]
+keyKind = "none"
+modifiers = []
+
+[behavior.hudMoveSpaceForwardHotkey]
+keyKind = "none"
+modifiers = []
+
+[behavior.hudNewSpaceHotkey]
+keyKind = "none"
+modifiers = []
+
+[behavior.hudDeleteSpaceHotkey]
+keyKind = "none"
+modifiers = []
+
+[behavior.hudCycleLayoutHotkey]
+keyKind = "none"
+modifiers = []
+
+[hudKeys]
+left = ["h", "left"]
+right = ["l", "right"]
+up = ["k", "up"]
+down = ["j", "down"]
+first = ["f"]
+last = ["e"]
+recent = ["r"]
+close = ["escape", "c"]
+searchWindows = ["/"]
+newSpace = ["a"]
+newSpaceAndFocus = ["t"]
+deleteSpace = ["w"]
+layoutBSP = ["b"]
+layoutStack = ["s"]
+layoutFloat = ["u"]
+cycleLayout = []
+moveSpaceBack = []
+moveSpaceForward = []
+previousSpace = ["p"]
+nextSpace = ["n"]
+
+[spacePins]
+
+
+[spaceTemplates]
+
+
+[behavior.hudPosition]
+kind = "center"
+
+[glyphStrip]
+enabled = true
+hideInFullscreen = true
+hideBehindWindows = true
+revealOnTopEdge = true
+drawOverMenuBarItems = false
+theme = "snazzy"
+showSpaceNumbers = true
+spaceLabelStyle = "numbers"
+showLayoutSuffix = true
+showBSPLayoutBadge = false
+showStackLayoutBadge = true
+showFloatLayoutBadge = true
+autoResizeMaxLength = 0.0
+verticalPadding = 4.0
+showAppIcons = true
+iconSource = "sbarFont"
+dedupeAppsPerSpace = true
+maxIconsPerSpace = 0
+iconSize = 12.0
+indexSize = 12.0
+highlightCurrentSpace = true
+backgroundMaterial = "none"
+glassStyle = "clear"
+glassClearVariant = 5
+glassRegularVariant = 11
+glassTintedVariant = 2
+glassTintedMaterial = "clear"
+matchHUDAppearance = false
+backgroundOpacity = 1.0
+matchBackgroundOpacity = false
+glassClearOpacity = 0.5
+glassRegularOpacity = 1.0
+glassTintedOpacity = 0.79
+solidOpacity = 0.5
+cornerRadius = 6.0
+margin = 0.0
+plainMargin = 6.0
+padding = 0.0
+lockPadding = true
+horizontalPadding = 4.0
+displayMode = "floating"
+iconSpacing = 0.0
+indexPadding = 2.0
+hoverPadding = 2.0
+hoverCornerRadius = 6.0
+showDisplaySeparators = true
+showAddSpaceButton = false
+showPlaceholders = true
+leftClickAction = "focusSpace"
+rightClickAction = "destroySpace"
+middleClickAction = "none"
+previewScale = 2.0
+scrollUpAction = "previewSpace"
+scrollDownAction = "none"
+position = "rightOfNotch"
+plainPosition = "custom"
+orientation = "horizontal"
+verticalLayout = "stacked"
+lockPosition = true
+customX = 0.631375080697224
+customY = 1.0
+customScreen = "37D8832A-2D66-02CA-B9F7-8F30A301B230"
+plainCustomX = 0.5857345299952763
+plainCustomY = 0.9992101105845181
+plainCustomScreen = "CBFD6544-2BFB-438B-8A65-BE1AE547C9E3"
+borderEnabled = false
+
+[appFont]
+updateMode = "auto"
+installedVersion = "v3.0.53"
+lastCheck = 1797639191
+
+[spaceNameProfiles]
+activeIndex = 0
+
+[spaceNameProfiles.0]
+name = "Default"
+
+[spaceNameProfiles.0.names]
+"1" = "Test"
+"2" = ""
+"3" = ""
+
+[advanced]
+socketHealthInterval = 60
+showExtraWindows = false
+refuseUntrustedYabai = false

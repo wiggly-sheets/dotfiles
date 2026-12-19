@@ -1,0 +1,14 @@
+proc            /proc           proc    defaults          0       0
+
+#System mounts
+PARTUUID=de870d36-01  /boot/firmware  vfat    defaults          0       2
+PARTUUID=de870d36-02  /               ext4    defaults,noatime  0       1
+
+# External / data disks
+UUID=43e5ed6a-9d03-4fe8-8f74-227523f0c7f0 /mnt/hdd1 ext4 errors=remount-ro,x-systemd.automount,x-systemd.device-timeout=10,defaults,noatime,nofaril 0 2
+UUID=3c0500a6-1296-4e83-83ae-2b7578410740 /mnt/hdd2 ext4 errors=remount-ro,x-systemd.automount,x-systemd.device-timeout=10,defaults,noatime,nofail 0 2
+
+# NAS Network Shares
+//10.0.0.2/Video/Movies /mnt/media/movies cifs credentials=/etc/samba/nas-creds,uid=1000,gid=1000,iocharset=utf8,file_mode=0775,dir_mode=0775,nounix,nofail,noserverino,x-systemd.automount 0 0
+//10.0.0.2/Video/TV /mnt/media/tv cifs credentials=/etc/samba/nas-creds,uid=1000,gid=1000,iocharset=utf8,file_mode=0775,dir_mode=0775,nounix,noserverino,nofail,x-systemd.automount 0 0
+//10.0.0.2/Music /mnt/media/music cifs credentials=/etc/samba/nas-creds,uid=1000,gid=1000,iocharset=utf8,file_mode=0775,dir_mode=0775,nounix,noserverino,nofail,x-systemd.automount 0 0

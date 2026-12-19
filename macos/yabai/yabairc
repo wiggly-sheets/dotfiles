@@ -1,0 +1,139 @@
+# scripting addition
+/opt/homebrew/bin/yabai -m signal --add event=dock_did_restart action="sudo /opt/homebrew/bin/yabai --load-sa && /opt/homebrew/bin/yabai -m config window_shadow off && /opt/homebrew/bin/yabai -m rule --apply"
+sudo /opt/homebrew/bin/yabai --load-sa
+
+# MAIN CONFIG
+CONFIGS=(
+  "layout bsp"
+  "window_origin_display focused"
+  "window_insertion_point focused"
+  "split_type auto"
+  "auto_balance on"
+  "split_ratio 0.50"
+  "window_placement second_child"
+  "window_topmost off"
+  "left_padding 0"
+  "right_padding 0"
+  "top_padding 0"
+  "bottom_padding 0"
+  "window_gap 0"
+  "window_shadow off"
+  "mouse_follows_focus on"
+  "focus_follows_mouse autoraise"
+  "mouse_modifier alt"
+  "mouse_action1 move"
+  "mouse_action2 resize"
+  "mouse_drop_action stack"
+  "insert_feedback_color 0xa1ffffff"
+  "window_native_tabs on"
+  "mouse_bsp_live_resize on"
+  "window_size_constraints on" # respect min/max sizes
+  "window_size_learning on" # learn min sizes apps don't report (Mail)
+  "window_size_steps on" # follow windows that resize in steps
+  "window_size_overflow overlap"
+  "real_fullscreen_menubar  hide" # hide | hover | show
+  "real_fullscreen_dock  hide" # hide | hover | show
+  "yabai -m config real_fullscreen_titlebar on" # off removes the title bar and toolbar
+)
+for cfg in "${CONFIGS[@]}"; do
+  /opt/homebrew/bin/yabai -m config $cfg
+done
+
+# helper for float rules
+yabai_rule() {
+  /opt/homebrew/bin/yabai -m rule --add "$@"
+  /opt/homebrew/bin/yabai -m rule --apply "$@"
+}
+
+# FLOAT/UNMANAGED APPS
+GRID_CENTER="6:6:1:1:4:4"
+FLOAT_APPS=(
+  "^System Settings$"
+  "^Calculator$"
+  "^Etcher$"
+  "^Raspberry Pi Imager$"
+  "^Blackmagic Disk Speed Test$"
+  "^Magic Disk Benchmark$"
+  "^coconutBattery$"
+  "^iPhone Mirroring$"
+  "^VMware Fusion$"
+  "^Leader Key$"
+  "^Mouseless$"
+  "^Steam$"
+  "^BetterCapture$"
+  "^Thaw$"
+  "^IINA$"
+  "^Atoll$"
+  "^Numi$"
+  "^Mousecape$"
+  "^Finder$"
+  "^2048 Game$"
+  "^BlueStacks$"
+  "^Only Switch$"
+  "^Clop$"
+  "^Speediness$"
+  "^BetterDisplay$"
+  "^Find Any File$"
+  "^ConnectMeNow4$"
+  "^Cyberduck$"
+  "^Mountain Duck$"
+  "^Syntax Highlight$"
+  "^WhatCable$"
+  "^KeyClu$"
+  "^KeyCastr$"
+  "^reAMP$"
+  "^Menuwhere$"
+  "^OnyX$"
+  "^Shortcat$"
+  "^PopClip$"
+  "^DockFix$"
+  "^PoolsuiteFM$"
+  "^MountMate$"
+  "^App Buddy$"
+  "^Default Folder X$"
+  "^Dato$"
+  "^OmniDiskSweeper$"
+  "^Network Utility$"
+  "^ImageOptim$"
+  "^GrandPerspective$"
+  "^Keka$"
+  "^Sikragur Creator$"
+  "^Whisky$"
+  "^SilentKnight3$"
+  "^Tailscale$"
+  "^Little Snitch$"
+  "^TimeMachineEditor$"
+  "^TheTimeMachineMechanic$"
+  "^TinkerTool$"
+  "^Archive Utility$"
+  "^Photo Booth$"
+  "^Steam$"
+  "^GOG Galaxy$"
+  "^Epic Games Launcher$"
+  "^Battle.net$"
+  "^Folder Preview$"
+  "^Plexamp$"
+  "^MacWhisper$"
+  "^Cotypist$"
+  "^BetterCapture$"
+  "^Time Machine$"
+  "^Eddie$"
+  "^Shottr$"
+  "^Star Wars - The Old Republic Launcher$"
+  "^Folder Preview Pro$"
+  "^Klack$"
+  "^Mole$"
+  "^Spacemap$"
+  "^Vorssaint$"
+  "^Stickies$"
+  "^Better Stickies$"
+  "^CodexBar$"
+  "^IconKeeper$"
+)
+for app in "${FLOAT_APPS[@]}"; do
+  yabai_rule \
+    app="$app" \
+    manage=off \
+    grid="$GRID_CENTER" \
+    sub-layer=above
+done

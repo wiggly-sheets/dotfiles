@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>BBEditDocumentType</key><string>ColorScheme</string>
+
+<key>BackgroundColor</key><string>hsla(0.64,0.11,0.89,1)</string>
+<key>PrimaryHighlightColor</key><string>hsla(0.64,0.23,0.81,1)</string>
+<key>SecondaryHighlightColor</key><string>hsla(0.62,0.44,0.70,1)</string>
+<key>DifferenceHighlightColor</key><string>hsla(0.62,0.44,0.70,1)</string>
+<key>InsertionPointLineHighlightColor</key><string>hsla(0.64,0.23,0.81,1)</string>
+<key>InvisibleOthersColor</key><string>hsla(0.64,0.20,0.51,1)</string>
+<key>InvisibleSpacesColor</key><string>hsla(0.64,0.25,0.73,1)</string>
+<key>SpellingColor</key><string>hsla(0.95,0.91,0.56,1)</string>
+<key>com.barebones.bblm.keyword</key><string>hsla(0.74,0.85,0.64,1)</string>
+<key>com.barebones.bblm.string</key><string>hsla(0.25,0.34,0.34,1)</string>
+<key>com.barebones.bblm.comment</key><string>hsla(0.64,0.25,0.61,1)</string>
+<key>com.barebones.bblm.variable</key><string>hsla(0.60,0.81,0.55,1)</string>
+<key>com.barebones.bblm.number</key><string>hsla(0.09,1.00,0.35,1)</string>
+<key>com.barebones.bblm.code</key><string>hsla(0.62,0.55,0.48,1)</string>
+<key>com.barebones.bblm.preprocessor</key><string>hsla(0.74,0.85,0.64,1)</string>
+<key>com.barebones.bblm.string</key><string>hsla(0.25,0.34,0.34,1)</string>
+<key>com.barebones.bblm.comment</key><string>hsla(0.64,0.25,0.61,1)</string>
+<key>com.barebones.bblm.variable</key><string>hsla(0.60,0.81,0.55,1)</string>
+<key>com.barebones.bblm.grep.metachar</key><string>hsla(0.74,0.85,0.64,1)</string>
+<key>com.barebones.bblm.grep.repeat</key><string>hsla(0.60,0.81,0.55,1)</string>
+<key>com.barebones.bblm.html.attribute-name</key><string>hsla(0.60,0.81,0.55,1)</string>
+<key>com.barebones.bblm.html.attribute-value</key><string>hsla(0.25,0.34,0.34,1)</string>
+<key>com.barebones.bblm.markdown.Emph</key><string>hsla(0.74,0.85,0.64,1)</string>
+
+</dict>
+</plist>

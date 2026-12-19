@@ -1,0 +1,16 @@
+# Version control
+\.git
+\.gitignore
+\.gitmodules
+
+# Documentation
+^/README.*
+^/LICENSE.*
+^/COPYING
+
+# Backup files
+.+~
+\#.*\#
+
+# Ignore OS metadata
+\.DS_Store

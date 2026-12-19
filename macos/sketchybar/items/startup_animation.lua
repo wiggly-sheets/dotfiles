@@ -1,0 +1,37 @@
+sbar.add("event", "lock", "com.apple.screenIsLocked")
+sbar.add("event", "unlock", "com.apple.screenIsUnlocked")
+
+local animator = sbar.add("item", "animator", {
+	position = "center",
+	drawing = false,
+	updates = true,
+})
+
+local function lock()
+	sbar.bar({
+		y_offset = -32,
+		margin = -200,
+		notch_width = 0,
+		blur_radius = 0,
+	})
+end
+
+local function unlock()
+	sbar.animate("sin", 25, function()
+		sbar.bar({
+			y_offset = 6,
+			notch_width = 200,
+			height = 30,
+			margin = 6,
+			shadow = "off",
+		})
+	end)
+end
+
+animator:subscribe("lock", function()
+	lock()
+end)
+
+animator:subscribe({ "unlock", "forced", "system_will_sleep" }, function()
+	unlock()
+end)

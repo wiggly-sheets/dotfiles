@@ -1,0 +1,127 @@
+local colors = require("colors")
+local settings = require("default")
+local icons = require("helpers.icons")
+
+local display = sbar.add("item", "display", {
+	icon = {
+		drawing = true,
+		font = { size = 10 },
+		color = colors.white,
+		padding_right = 2,
+		padding_left = 6,
+		y_offset = 6,
+	},
+	label = {
+		drawing = true,
+		font = { family = settings.default, size = 9 },
+		color = colors.yellow,
+		padding_right = 0,
+		padding_left = -16,
+		y_offset = -5,
+	},
+	position = "right",
+	updates = true,
+	padding_right = 5,
+})
+
+local display_left_click =
+	'osascript -e \'tell application "System Events" to keystroke "d" using {command down, option down, control down}\''
+
+local display_flux_click =
+	'osascript -e \'tell application "System Events" to tell process "Flux" to click menu bar item 1 of menu bar 2\''
+
+local display_wallpaper_click =
+	'osascript -e \'tell application "System Events" to tell process "Wallpaper Selector" to click menu bar item 1 of menu bar 2\''
+
+local display_switch_click = "~/dotfiles/yabai/scripts/layout.sh"
+
+local function handle_display_click(env)
+	if env.BUTTON == "left" then
+		sbar.exec(display_left_click)
+	elseif env.BUTTON == "right" then
+		sbar.exec(display_flux_click)
+	elseif env.BUTTON == "other" then
+		sbar.exec(display_switch_click)
+	elseif env.MODIFIER == "cmd" then
+		sbar.exec(display_wallpaper_click)
+	end
+end
+
+display:subscribe("mouse.clicked", handle_display_click)
+
+local function update_display()
+	local icons = {
+		main_only = icons.display.main_only,
+		secondary_only = icons.display.secondary_only,
+		both = icons.display.both,
+		none = icons.display.none,
+	}
+
+	local results = {}
+
+	local function get_brightness(display_name, callback)
+		local cmd = string.format('betterdisplaycli get --n="%s" --brightness=%%', display_name)
+		sbar.exec(cmd, function(result)
+			local value = tonumber(result)
+			if value then
+				callback(math.floor(value * 100))
+			else
+				callback(nil)
+			end
+		end)
+	end
+
+	get_brightness("built-in", function(main_brightness)
+		results["main"] = main_brightness
+		get_brightness("sceptre", function(secondary_brightness)
+			results["secondary"] = secondary_brightness
+
+			local label = ""
+			local icon = icons.none
+
+			if results["main"] and results["secondary"] then
+				icon = icons.both
+				label = string.format("%d%% & %d%%", results["secondary"], results["main"])
+			elseif results["secondary"] then
+				icon = icons.secondary_only
+				label = string.format("%d%%", results["secondary"])
+			elseif results["main"] then
+				icon = icons.main_only
+				label = string.format("%d%%", results["main"])
+			else
+				icon = icons.none
+				label = "?"
+			end
+
+			display:set({
+				icon = { string = icon, color = colors.white },
+				label = { string = label, color = colors.yellow },
+			})
+		end)
+	end)
+end
+
+display:subscribe({ "display_change", "brightness_change", "system_woke" }, update_display)
+
+-- ======== Hover effects ========
+local function add_hover(item)
+	item:subscribe("mouse.entered", function()
+		item:set({
+			background = {
+				drawing = true,
+				color = colors.hover,
+				corner_radius = 20,
+				height = 25,
+				x_offset = 0,
+			},
+		})
+	end)
+
+	item:subscribe({ "mouse.exited", "mouse.entered.global", "mouse.exited.global" }, function()
+		item:set({ background = { drawing = false } })
+	end)
+end
+
+add_hover(display)
+
+update_display()

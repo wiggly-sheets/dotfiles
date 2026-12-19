@@ -1,0 +1,24 @@
+# Version control
+\.git
+\.gitignore
+\.gitmodules
+
+# Documentation
+^/README.*
+^/LICENSE.*
+^/COPYING
+
+# Backup files
+.+~
+\#.*\#
+
+# Repo-only directories
+^/scripts
+^/skills
+^/stow
+^/common
+^/macos
+^/linux
+
+# Ignore OS metadata
+\.DS_Store

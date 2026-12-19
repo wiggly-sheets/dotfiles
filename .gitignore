@@ -1,0 +1,147 @@
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+.Icon?
+._*
+.Spotlight-V100
+.Trashes
+.VolumeIcon.icns
+
+# Temporary files
+*.swp
+*.swo
+*.bak
+*.tmp
+*~
+*.orig
+*.rej
+
+# Logs
+*.log
+
+# Node / npm
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+
+# Ruby
+*.gem
+*.rbc
+.bundle/
+vendor/bundle/
+
+# Rust / Cargo
+target/
+
+# Go
+bin/
+*.exe
+*.test
+*.out
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+*.nvim/
+*.swp
+*.undo
+*.cache
+*.tags
+
+# tmuxinator / session files
+*.tmux
+
+# Homebrew Casks / Stow dotfiles
+.stow-local
+.DS_Store
+.env.local
+.env
+
+# Terminal / shell stuff
+*.zcompdump
+*.zshrc.save
+*.zsh_history
+*.zsh_sessions
+*.zcompdump_capture
+
+# Misc
+*.png
+*.jpg
+*.jpeg
+*.ico
+*.pdf
+*.mp4
+*.mp3
+*.mov
+*.mkv
+bin
+lazy-lock.json
+
+# Dotfiles backup
+*.bak
+*.old
+*.backup
+
+# FZF / fzf-git temporary
+*.fzf
+
+# API keys and local credentials
+sketchybar/helpers/weather_vars.lua
+connectmenow/ConnectMeNow_ConfigBackup_*.ini
+.env.*
+*.env
+!.env.example
+
+#sketchybar theming file
+current_theme
+
+#sketchybar setup file
+current_setup
+
+*.mbd
+
+# Local app state
+obsidian/workspace.json
+CodeEdit/editor-restoration.db
+opencode/session-reflections/
+
+# Obsidian plugin vendor bundles (reinstall via community plugins)
+obsidian/plugins/
+
+# Auto-generated / vendored
+karabiner/automatic_backups/
+hunk/state.json
+yazi/plugins/
+yazi/flavors/
+
+# CodeEdit vendored language servers
+CodeEdit/Language Servers/stylua/
+
+# orca plugins (local only, not shared)
+opencode/plugins/orca-opencode-status.js
+opencode/plugins/orca-opencode-status-tui/tui.js
+
+
+# Generated/runtime state (not shared)
+vifminfo.json
+broot/launcher/installed-v*
+.zcompdump*

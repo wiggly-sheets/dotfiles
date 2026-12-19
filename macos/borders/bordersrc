@@ -1,0 +1,13 @@
+#!/bin/bash
+options=(
+  hidpi=on
+  width=2.0
+  active_color=0xffc0caf5
+  style=round
+  ax_focus=on
+  active_only=on
+  position=inside
+  hide_single_window=on
+  blacklist="Phone Mirroring,Passwords,Stickies"
+)
+borders "${options[@]}"

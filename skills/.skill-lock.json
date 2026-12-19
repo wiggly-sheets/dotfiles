@@ -1,0 +1,643 @@
+{
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "cline",
+    "codex",
+    "cursor",
+    "droid",
+    "fx",
+    "gemini-cli",
+    "github-copilot",
+    "kilo",
+    "kimi-code-cli",
+    "opencode",
+    "pi",
+    "warp",
+    "zed"
+  ],
+  "skills": {
+    "agent-cli": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.059Z",
+      "pluginName": "bama",
+      "skillFolderHash": "075b303383129dd6f07b1b7a9854a3dbc844d276",
+      "skillPath": "skills/code/agent-cli/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.059Z"
+    },
+    "app-brief": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.066Z",
+      "pluginName": "bama",
+      "skillFolderHash": "9c46b915de0ffe335b75ed0b08e3cb61863f5e54",
+      "skillPath": "skills/start/app-brief/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.066Z"
+    },
+    "app-icon": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.067Z",
+      "pluginName": "bama",
+      "skillFolderHash": "eaaa13ac18086b383ab000398a12089547f9d4e0",
+      "skillPath": "skills/design/app-icon/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.067Z"
+    },
+    "ask-matt": {
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "installedAt": "2026-07-30T21:05:53.926Z",
+      "skillFolderHash": "5335e4c6f4d929dbc85083247dab246859da1f8b",
+      "skillPath": "skills/engineering/ask-matt/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-13T14:54:36.707Z"
+    },
+    "bama": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.069Z",
+      "pluginName": "bama",
+      "skillFolderHash": "cd3789992e294a1aa48adf47c4504b951c3025d1",
+      "skillPath": "skills/start/bama/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.069Z"
+    },
+    "build-and-verify": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.070Z",
+      "pluginName": "bama",
+      "skillFolderHash": "f6ce80d9387731fc3bf458d43cf65dbcf2737235",
+      "skillPath": "skills/ship/build-and-verify/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.070Z"
+    },
+    "claude-handoff": {
+      "installedAt": "2026-07-30T21:05:53.939Z",
+      "skillFolderHash": "57d198aca08eddccb113632d52c6c13f1f3066ac",
+      "skillPath": "skills/in-progress/claude-handoff/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "clone": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.070Z",
+      "pluginName": "bama",
+      "skillFolderHash": "b405608046dacdf3001fda2dad1783bf9d279b03",
+      "skillPath": "skills/plan/clone/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.070Z"
+    },
+    "code-review": {
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "installedAt": "2026-07-30T21:05:53.927Z",
+      "skillFolderHash": "a9a6c457e738cf5761263878fb5a85c80b464b62",
+      "skillPath": "skills/engineering/code-review/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-14T16:45:59.875Z"
+    },
+    "codebase-design": {
+      "installedAt": "2026-07-30T21:05:53.928Z",
+      "skillFolderHash": "4cbe1c131e1ea54109cb1e4e5f3c505810db6606",
+      "skillPath": "skills/engineering/codebase-design/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "design-from-app": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.071Z",
+      "pluginName": "bama",
+      "skillFolderHash": "b4849a140c338f4af90de1c1f1e49f77e5273e79",
+      "skillPath": "skills/design/design-from-app/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.071Z"
+    },
+    "design-kit": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.072Z",
+      "pluginName": "bama",
+      "skillFolderHash": "e1707905fd029893a598b51d308b91916b42dfd9",
+      "skillPath": "skills/design/design-kit/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.072Z"
+    },
+    "design-system": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.073Z",
+      "pluginName": "bama",
+      "skillFolderHash": "aecf6c30e9c0f40b1aa080dd03ed4c79563999ad",
+      "skillPath": "skills/design/design-system/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.073Z"
+    },
+    "diagnosing-bugs": {
+      "installedAt": "2026-07-30T21:05:53.928Z",
+      "skillFolderHash": "5fdd6cc53385395441910b026c72d71768e993d4",
+      "skillPath": "skills/engineering/diagnosing-bugs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "domain-modeling": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "installedAt": "2026-07-30T21:05:53.928Z",
+      "skillFolderHash": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda",
+      "skillPath": "skills/engineering/domain-modeling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-04T20:48:18.421Z"
+    },
+    "find-skills": {
+      "commit": "aa68c188ed117887708f51c7cc051a837e2f955f",
+      "installedAt": "2026-10-16T14:35:11.655Z",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-12-16T20:03:34.260Z"
+    },
+    "frontend-design": {
+      "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "installedAt": "2026-11-23T14:21:07.975Z",
+      "pluginName": "example-skills",
+      "skillFolderHash": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "skillPath": "skills/frontend-design/SKILL.md",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "updatedAt": "2026-11-23T14:21:07.975Z"
+    },
+    "git-guardrails-claude-code": {
+      "installedAt": "2026-07-30T21:05:53.940Z",
+      "skillFolderHash": "ceed97af09633b300826d0ca0b1464c527ec9a35",
+      "skillPath": "skills/misc/git-guardrails-claude-code/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "grill-me": {
+      "installedAt": "2026-07-30T21:05:53.929Z",
+      "skillFolderHash": "3df14e2d3a89459bf300614be9247e3ce74798f8",
+      "skillPath": "skills/productivity/grill-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "grill-with-docs": {
+      "installedAt": "2026-07-30T21:05:53.930Z",
+      "skillFolderHash": "eedaf2562c83155115e9c649fa3ecaac2e10e81d",
+      "skillPath": "skills/engineering/grill-with-docs/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "grilling": {
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "installedAt": "2026-07-30T21:05:53.930Z",
+      "skillFolderHash": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-09T18:24:46.103Z"
+    },
+    "handoff": {
+      "commit": "f72828b1963140a33111a18bb3c4c64ebac305bc",
+      "installedAt": "2026-07-30T21:05:53.931Z",
+      "skillFolderHash": "44fecd2acde867438e5373f50921487af6313a83",
+      "skillPath": "skills/productivity/handoff/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T20:16:33.796Z"
+    },
+    "implement": {
+      "commit": "4cf254eb8ad1036500595515332f8b3030c25cce",
+      "installedAt": "2026-07-30T21:05:53.931Z",
+      "skillFolderHash": "13f634ff0bde6f39cc7dc02bd775e9b685b70178",
+      "skillPath": "skills/engineering/implement/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-15T18:41:11.669Z"
+    },
+    "improve-architecture": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.074Z",
+      "pluginName": "bama",
+      "skillFolderHash": "698ed7a30bd6302fea23afcd027c06d8af0cdba8",
+      "skillPath": "skills/code/improve-architecture/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.074Z"
+    },
+    "improve-codebase-architecture": {
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "installedAt": "2026-07-30T21:05:53.932Z",
+      "skillFolderHash": "613f044467ff738b3478f4bf1cdd876f34db7f74",
+      "skillPath": "skills/engineering/improve-codebase-architecture/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-14T16:46:02.720Z"
+    },
+    "improve-loop": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.074Z",
+      "pluginName": "bama",
+      "skillFolderHash": "224c125dcd5a241c72da278216d28ca61cce3076",
+      "skillPath": "skills/ship/improve-loop/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.074Z"
+    },
+    "layout-grid": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.075Z",
+      "pluginName": "bama",
+      "skillFolderHash": "71638e4ae2217e75e8b2f34f3d478fdceae44c1a",
+      "skillPath": "skills/design/layout-grid/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.075Z"
+    },
+    "loop-me": {
+      "installedAt": "2026-07-30T21:05:53.940Z",
+      "skillFolderHash": "a0dfdc3562686d920900973b50289b36e2f7eafe",
+      "skillPath": "skills/in-progress/loop-me/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "mac-design": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.076Z",
+      "pluginName": "bama",
+      "skillFolderHash": "9140e6abb5696791f1b4f130f5e1ffe0e65db7ad",
+      "skillPath": "skills/design/mac-design/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.076Z"
+    },
+    "macos-auto-update": {
+      "commit": "a60365ae85bfc3d1f2f8b260b080d77bfb2f3ec0",
+      "installedAt": "2026-12-10T16:48:08.139Z",
+      "skillFolderHash": "1b5b70439fb497e1aeb113ef14345fca67c61726",
+      "skillPath": "auto-update/SKILL.md",
+      "source": "fayazara/macos-app-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fayazara/macos-app-skills.git",
+      "updatedAt": "2026-12-10T16:48:08.139Z"
+    },
+    "macos-build": {
+      "commit": "a60365ae85bfc3d1f2f8b260b080d77bfb2f3ec0",
+      "installedAt": "2026-12-10T16:48:08.145Z",
+      "skillFolderHash": "642028670addbc263a9d19500452da4cf93eea48",
+      "skillPath": "build/SKILL.md",
+      "source": "fayazara/macos-app-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fayazara/macos-app-skills.git",
+      "updatedAt": "2026-12-10T16:48:08.145Z"
+    },
+    "macos-notch-ui": {
+      "commit": "a60365ae85bfc3d1f2f8b260b080d77bfb2f3ec0",
+      "installedAt": "2026-12-10T16:48:08.147Z",
+      "skillFolderHash": "3ca7b83fcd7028bc4bae0b61c5c90d379de9f458",
+      "skillPath": "notch-ui/SKILL.md",
+      "source": "fayazara/macos-app-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fayazara/macos-app-skills.git",
+      "updatedAt": "2026-12-10T16:48:08.147Z"
+    },
+    "macos-patterns": {
+      "commit": "a60365ae85bfc3d1f2f8b260b080d77bfb2f3ec0",
+      "installedAt": "2026-12-10T16:48:08.150Z",
+      "skillFolderHash": "8d729c6b4616b233b7a3ed322d9a8bfc7d7ef269",
+      "skillPath": "macos-patterns/SKILL.md",
+      "source": "fayazara/macos-app-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fayazara/macos-app-skills.git",
+      "updatedAt": "2026-12-10T16:48:08.150Z"
+    },
+    "macos-release": {
+      "commit": "a60365ae85bfc3d1f2f8b260b080d77bfb2f3ec0",
+      "installedAt": "2026-12-10T16:48:08.155Z",
+      "skillFolderHash": "1d7e710fb1855cf223b9da5e506c0aac372833df",
+      "skillPath": "release/SKILL.md",
+      "source": "fayazara/macos-app-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fayazara/macos-app-skills.git",
+      "updatedAt": "2026-12-10T16:48:08.155Z"
+    },
+    "macos-settings-ui": {
+      "commit": "a60365ae85bfc3d1f2f8b260b080d77bfb2f3ec0",
+      "installedAt": "2026-12-10T16:48:08.156Z",
+      "skillFolderHash": "3ecd3e9bef7b1860cbffa767d6d08e88300865dc",
+      "skillPath": "settings-ui/SKILL.md",
+      "source": "fayazara/macos-app-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/fayazara/macos-app-skills.git",
+      "updatedAt": "2026-12-10T16:48:08.156Z"
+    },
+    "migrate-to-shoehorn": {
+      "installedAt": "2026-07-30T21:05:53.940Z",
+      "skillFolderHash": "0aea91a3599a4bf7aeec17e3262d4cbcfcbeec23",
+      "skillPath": "skills/misc/migrate-to-shoehorn/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "new-mac-app": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.077Z",
+      "pluginName": "bama",
+      "skillFolderHash": "6279fe939b00459d27bd9159ba6504ce48ebe33a",
+      "skillPath": "skills/start/new-mac-app/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.077Z"
+    },
+    "os-integrations": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.078Z",
+      "pluginName": "bama",
+      "skillFolderHash": "a34ef991f4dd74b96862a06f09e96158ad8542d9",
+      "skillPath": "skills/code/os-integrations/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.078Z"
+    },
+    "performance": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.078Z",
+      "pluginName": "bama",
+      "skillFolderHash": "5a07d5b16205e86a05549d434b80d0aae6af267e",
+      "skillPath": "skills/code/performance/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.078Z"
+    },
+    "prototype": {
+      "commit": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "installedAt": "2026-07-30T21:05:53.933Z",
+      "skillFolderHash": "8772a89f74943327faafd692747b6cd778af7cca",
+      "skillPath": "skills/engineering/prototype/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-04T20:48:20.988Z"
+    },
+    "research": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-07-30T21:05:53.934Z",
+      "pluginName": "bama",
+      "skillFolderHash": "bd3679a89ff54d836cc6fa27b00fcf5a057f502d",
+      "skillPath": "skills/plan/research/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.082Z"
+    },
+    "scaffold-exercises": {
+      "installedAt": "2026-07-30T21:05:53.941Z",
+      "skillFolderHash": "44a0ee332b9d67ebbd59389c7eb4e5aff1ce845c",
+      "skillPath": "skills/misc/scaffold-exercises/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "setup-matt-pocock-skills": {
+      "commit": "0cf239c83ccd814b53e8d526dd7bef0e9a49aca3",
+      "installedAt": "2026-07-30T21:05:53.935Z",
+      "skillFolderHash": "0b4c5caae7759a359178e2958ee89643864ab5c1",
+      "skillPath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-16T20:03:33.087Z"
+    },
+    "setup-ts-deep-modules": {
+      "commit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
+      "installedAt": "2026-07-30T21:05:53.942Z",
+      "skillFolderHash": "cf5989f7012ee8a0157a46f11062c79bd5b83f65",
+      "skillPath": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-07T23:46:45.990Z"
+    },
+    "swift-swiftui": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.085Z",
+      "pluginName": "bama",
+      "skillFolderHash": "0c7aa47c3818466557690addeb3801d0d9ecbe5c",
+      "skillPath": "skills/code/swift-swiftui/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.085Z"
+    },
+    "swiftui-expert-skill": {
+      "commit": "5d05fea14f6a570b347ff20326a874ed8e4e5c0b",
+      "installedAt": "2026-12-10T16:51:37.555Z",
+      "pluginName": "swiftui-expert",
+      "skillFolderHash": "d2548a0f102d61f0c53499ab779645c9e2dd91f2",
+      "skillPath": "skills/swiftui-expert-skill/SKILL.md",
+      "source": "AvdLee/SwiftUI-Agent-Skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/AvdLee/SwiftUI-Agent-Skill.git",
+      "updatedAt": "2026-12-14T16:46:05.027Z"
+    },
+    "swiftui-pro": {
+      "commit": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "installedAt": "2026-12-10T16:50:45.121Z",
+      "pluginName": "swiftui-pro",
+      "skillFolderHash": "1a9d5b3dfc4051b6d9ce252d58e32f1ec39b12f5",
+      "skillPath": "swiftui-pro/SKILL.md",
+      "source": "twostraws/SwiftUI-Agent-Skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/twostraws/SwiftUI-Agent-Skill.git",
+      "updatedAt": "2026-12-10T16:50:45.121Z"
+    },
+    "tdd": {
+      "commit": "7dd7987c1ed67ba8703b93955830fc755546ec21",
+      "installedAt": "2026-07-30T21:05:53.936Z",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-13T14:54:38.153Z"
+    },
+    "teach": {
+      "commit": "665a2d04a818b88e57e5f535f958794134857c25",
+      "installedAt": "2026-07-30T21:05:53.936Z",
+      "skillFolderHash": "7ae07617979cbb2ad1a90bc4668c2f4f60538e30",
+      "skillPath": "skills/productivity/teach/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-14T16:46:05.011Z"
+    },
+    "test-mac-app": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.086Z",
+      "pluginName": "bama",
+      "skillFolderHash": "a05eef021378190d0bc3c826039a50ad8f9a7e31",
+      "skillPath": "skills/ship/test-mac-app/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.086Z"
+    },
+    "to-questionnaire": {
+      "installedAt": "2026-07-30T21:05:53.942Z",
+      "skillFolderHash": "46dfbeeba12a9e52eef446676f42e7551023d9a9",
+      "skillPath": "skills/productivity/to-questionnaire/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "to-spec": {
+      "installedAt": "2026-07-30T21:05:53.937Z",
+      "skillFolderHash": "136b9651747cfccbfbb7c50a6b0dfb757e7547d2",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "to-tickets": {
+      "commit": "fe3b143d813e0d9f0b22531e4e4c5f239745d643",
+      "installedAt": "2026-07-30T21:05:53.937Z",
+      "skillFolderHash": "bf9012dd0781987ec693a52e3820f0dffc954824",
+      "skillPath": "skills/engineering/to-tickets/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-30T23:12:14.598Z"
+    },
+    "triage": {
+      "installedAt": "2026-07-30T21:05:53.937Z",
+      "skillFolderHash": "4cb951d62ecccaed601cdc5f9a1b7b3d8a799635",
+      "skillPath": "skills/engineering/triage/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "user-stories": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.091Z",
+      "pluginName": "bama",
+      "skillFolderHash": "c7c7b700caafe172930a43671cf723fa918d4036",
+      "skillPath": "skills/plan/user-stories/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.091Z"
+    },
+    "ux-design": {
+      "commit": "22dc792ea040a35270c219c669f626594267aa1f",
+      "installedAt": "2026-12-10T16:49:46.099Z",
+      "pluginName": "bama",
+      "skillFolderHash": "399dd03de16dcee8a170ce6f0f3f32d98c709c9b",
+      "skillPath": "skills/design/ux-design/SKILL.md",
+      "source": "daveebbelaar/bama",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/daveebbelaar/bama.git",
+      "updatedAt": "2026-12-10T16:49:46.099Z"
+    },
+    "wayfinder": {
+      "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
+      "installedAt": "2026-07-30T21:05:53.938Z",
+      "skillFolderHash": "d1a09107256c675ba10ad0947ca14f348e68accd",
+      "skillPath": "skills/engineering/wayfinder/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-17T22:34:42.982Z"
+    },
+    "wizard": {
+      "commit": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "installedAt": "2026-07-30T21:05:53.943Z",
+      "skillFolderHash": "911dd23e736b0e9446790281d29c69e4413c7113",
+      "skillPath": "skills/engineering/wizard/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-18T23:29:32.686Z"
+    },
+    "writing-beats": {
+      "installedAt": "2026-07-30T21:05:53.943Z",
+      "skillFolderHash": "3a28fb076fdaaec0927080718abb98fc0f340011",
+      "skillPath": "skills/in-progress/writing-beats/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "writing-fragments": {
+      "installedAt": "2026-07-30T21:05:53.944Z",
+      "skillFolderHash": "98e500e0097ec80f52f6a024c5a2ff6d15235bdb",
+      "skillPath": "skills/in-progress/writing-fragments/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    },
+    "writing-shape": {
+      "installedAt": "2026-07-30T21:05:53.944Z",
+      "skillFolderHash": "ac92229646fccf7315ae139c37b479b3790617f2",
+      "skillPath": "skills/in-progress/writing-shape/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-13T07:25:39.359Z"
+    }
+  },
+  "version": 3
+}
